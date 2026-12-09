@@ -27,8 +27,8 @@ Both students collaborated on the presentation structure, examples and final rev
 
 ## Links
 
-- **GitHub repository (this copy):** https://github.com/vistula-team-project-73166/angular-java-rest-presentation
-- **YouTube recording:** YOUTUBE_URL_HERE
+- **GitHub repository :** https://github.com/vistula-team-project-73166/angular-java-rest-presentation
+- **YouTube recording: https://www.youtube.com/watch?v=lS2DWNWnc2A)
 - **PowerPoint (editable .pptx):** [angular-java-rest-presentation.pptx](https://github.com/vistula-team-project-73166/angular-java-rest-presentation/blob/main/angular-java-rest-presentation.pptx)
 - **Team repository (Tommaso Filippo):** https://github.com/TommasoFilippo72708/angular-java-rest-presentation
 
@@ -53,22 +53,6 @@ After watching this presentation, viewers should be able to:
 - Describe how Angular HttpClient communicates with a Java REST backend.
 - Recognise common integration errors and development best practices.
 
-## Contents and Timestamps
-
-Replace the times below with the real times from the YouTube video.
-
-| Time | Section |
-|---|---|
-| 00:00 | Introduction to web applications |
-| 00:00 | Client–server architecture |
-| 00:00 | Angular fundamentals (slides 5–12) |
-| 00:00 | REST API concepts, resource-oriented URLs and CRUD operations |
-| 00:00 | HTTP methods, status codes and JSON |
-| 00:00 | Java backend and Spring Boot |
-| 00:00 | Angular and Java REST API integration |
-| 00:00 | Common errors and good practices |
-| 00:00 | Advantages and limitations of the architecture |
-| 00:00 | Summary and references |
 
 ## Presentation Materials
 
